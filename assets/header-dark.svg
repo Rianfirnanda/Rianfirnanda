@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="t">
+  <title id="t">Rian Firnanda Irsyadani. Public administration, software, and applied AI.</title>
+  <rect width="1200" height="320" rx="14" fill="#101214"/>
+  <rect x="20.5" y="20.5" width="1159" height="279" rx="4" fill="none" stroke="#B9A273" stroke-opacity=".32"/>
+  <g font-family="Georgia, 'Times New Roman', serif">
+    <text x="72" y="96" font-size="19" letter-spacing="5" fill="#B9A273">BENGKULU, INDONESIA</text>
+    <text x="68" y="184" font-size="76" fill="#F2EEE5">Rian Firnanda Irsyadani</text>
+    <rect x="72" y="214" width="72" height="2" fill="#B9A273"/>
+    <text x="72" y="262" font-size="29" font-style="italic" fill="#A9ABAE">Public administration, software, and applied AI</text>
+  </g>
+</svg>
