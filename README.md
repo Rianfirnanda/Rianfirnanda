@@ -46,6 +46,7 @@ Indonesian (native) and English (limited working proficiency).
 | :--- | :--- | :--- |
 | 2026 | [Generative AI Leader](https://www.coursera.org/account/accomplishments/professional-cert/FQ7Y9J473BAT) | Google Cloud |
 | | [AI Fluency: AI Capabilities & Limitations](https://verify.skilljar.com/c/2ezoyenn7p5f) | Anthropic |
+| | [Generative AI: Governance, Policy, and Emerging Regulation](https://www.coursera.org/account/accomplishments/verify/TTYRVEN94HG5) | University of Michigan |
 | | [AI Fundamentals](https://www.coursera.org/account/accomplishments/verify/LQ5K5H9SLS0Q) | Google |
 | | [Start Writing Prompts like a Pro](https://www.coursera.org/account/accomplishments/verify/M4UQ0QYUXQIZ) | Google |
 | | [Design Prompts for Everyday Work Tasks](https://www.coursera.org/account/accomplishments/verify/LP9VPPRCPYU9) | Google |
