@@ -51,7 +51,7 @@ Indonesian (native) and English (limited working proficiency).
 | | [Design Prompts for Everyday Work Tasks](https://www.coursera.org/account/accomplishments/verify/LP9VPPRCPYU9) | Google |
 | | [Speed Up Data Analysis and Presentation Building](https://www.coursera.org/account/accomplishments/verify/ACL7IJDJ234J) | Google |
 | | UKBI, Indonesian Language Proficiency Test, score 601 | Badan Bahasa |
-| | TOEFL, score 483 | UPA Bahasa, Universitas Bengkulu |
+| | TOEFL Prediction, score 483 | UPA Bahasa, Universitas Bengkulu |
 | 2024 | Junior Graphic Designer | BNSP |
 | 2023 | [Certified Cyber Security Analyst (C3SA)](https://www.credential.net/2792781d-aa04-4f71-9f0c-4513d8ea6499) | CyberWarFare Labs |
 | | [Foundations of Cybersecurity](https://www.coursera.org/account/accomplishments/verify/XB25SLSSL6PW) | Google |
