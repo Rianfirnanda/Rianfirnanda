@@ -16,10 +16,16 @@ Web design, IT consulting, administrative support, information management, techn
 ### Skills
 
 **Public sector**<br>
-Public administration, public policy, governance, quality assurance, office administration, data analysis, project management
+Public administration, public policy, governance, quality assurance, office administration, project management
+
+**Data analysis**<br>
+Statistical data processing (SPSS and R), surveys and tracer studies, data checking and verification, interview coding, sentiment analysis, data dashboards, Python
+
+**Databases**<br>
+MySQL, SQLite, Cloud Firestore, table and relationship design, SQL queries for data summaries
 
 **Web and software**<br>
-PHP, Laravel, CodeIgniter, JavaScript, HTML/CSS, databases, Git and GitHub
+PHP, Laravel, CodeIgniter, JavaScript, HTML/CSS, Git and GitHub
 
 **AI and cloud**<br>
 Generative AI, prompt engineering, Google AI Studio, AWS, machine learning foundations, AI enablement, AI product strategy
